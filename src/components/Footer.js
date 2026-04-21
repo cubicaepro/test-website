@@ -15,7 +15,7 @@ const Footer = () => {
                 href={href}
                 target="_blank"
                 className="footer-icon"
-                rel="nonereffer">
+                rel="noopener noreferrer">
                 <i className={icon}></i>
               </a>
             </li>
